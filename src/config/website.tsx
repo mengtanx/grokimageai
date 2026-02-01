@@ -1,12 +1,6 @@
 import { PaymentTypes, PlanIntervals } from '@/payment/types';
 import type { WebsiteConfig } from '@/types';
 
-/**
- * website config, without translations
- *
- * docs:
- * https://mksaas.com/docs/config/website
- */
 export const websiteConfig: WebsiteConfig = {
   ui: {
     mode: {
@@ -21,13 +15,8 @@ export const websiteConfig: WebsiteConfig = {
       logoDark: '/logo-dark.png',
     },
     social: {
-      github: 'https://github.com/MkSaaSHQ',
-      twitter: 'https://mksaas.link/twitter',
-      blueSky: 'https://mksaas.link/bsky',
-      discord: 'https://mksaas.link/discord',
-      mastodon: 'https://mksaas.link/mastodon',
-      linkedin: 'https://mksaas.link/linkedin',
-      youtube: 'https://mksaas.link/youtube',
+      twitter: 'https://x.com/grokimageai',
+      discord: 'https://discord.gg/grokimageai',
     },
   },
   features: {
@@ -48,7 +37,7 @@ export const websiteConfig: WebsiteConfig = {
   },
   auth: {
     enableGoogleLogin: true,
-    enableGithubLogin: true,
+    enableGithubLogin: false, // 禁用 GitHub 登录
     enableCredentialLogin: true,
   },
   i18n: {
@@ -76,8 +65,8 @@ export const websiteConfig: WebsiteConfig = {
   },
   mail: {
     provider: 'resend',
-    fromEmail: 'MkSaaS <support@mksaas.com>',
-    supportEmail: 'MkSaaS <support@mksaas.com>',
+    fromEmail: 'Grok Image AI <support@grokimageai.com>',
+    supportEmail: 'Grok Image AI <support@grokimageai.com>',
   },
   newsletter: {
     enable: true,

@@ -65,3 +65,13 @@ next-env.d.ts
 .dev.vars
 .dev.vars*
 !.dev.vars.example
+
+# Auto Claude data directory
+.auto-claude/
+
+# Alma
+.alma-snapshots/
+
+# Agent
+.agents/
+.codex/

@@ -1,3 +1,4 @@
+import { Agentation } from 'agentation';
 import { Analytics } from '@/analytics/analytics';
 import {
   fontBricolageGrotesque,
@@ -71,6 +72,7 @@ export default async function LocaleLayout({
               <Toaster richColors position="top-right" offset={64} />
               <TailwindIndicator />
               <Analytics />
+              {process.env.NODE_ENV === 'development' && <Agentation />}
             </Providers>
           </NextIntlClientProvider>
         </NuqsAdapter>

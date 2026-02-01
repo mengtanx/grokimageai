@@ -1,8 +1,8 @@
 {
   "Metadata": {
-    "name": "MkSaaS Demo",
-    "title": "MkSaaS - 最好的 AI SaaS 模板",
-    "description": "MkSaaS 是构建 AI SaaS 的最佳模板，使用 MkSaaS 可以在几天内轻松构建您的 AI SaaS，简单且毫不费力。"
+    "name": "Grok Image AI",
+    "title": "Grok Image AI - 最好的 AI 图片生成器",
+    "description": "Grok Image AI 是最好的 AI 图片生成工具，使用 Grok Image AI 可以在几秒钟内轻松生成您想要的图片。"
   },
   "Common": {
     "premium": "付费文章",
@@ -799,7 +799,7 @@
     "title": "MkSaaS",
     "description": "使用 MkSaaS 在几天内轻松构建您的 AI SaaS 产品",
     "hero": {
-      "title": "使用 MkSaaS 轻松构建您的 AI SaaS 产品",
+      "title": "在几天内轻松轻松地打造 AI SaaS",
       "description": "MkSaaS 是构建 AI SaaS 的最佳模板，内置 AI、身份验证、全球支付、博客、文档、邮件订阅、SEO、多彩主题、丰富组件等。",
       "introduction": "介绍 MkSaaS 模板",
       "primary": "开始使用",
