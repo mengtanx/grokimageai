@@ -73,5 +73,6 @@ next-env.d.ts
 .alma-snapshots/
 
 # Agent
+.agent/
 .agents/
 .codex/
